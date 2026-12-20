@@ -35,7 +35,7 @@ Weitere Abhängigkeiten:
 Der Gamemode wurde von RageMP portiert, an einigen Stellen unsauber geschrieben und natürlich nicht zu 100% fertig. Hier und da kann es zu Bugs kommen, diese könnt Ihr gerne hier oder bei mir im Discord melden.
 Bitte beachtet zusätzlich, das der Gamemode für eine Auflösung von 1920x1080 ausgelegt wurde.
 
-Testserver: https://bit.ly/3MMK5nD
+Testserver: [https://bit.ly/3MMK5nD](https://forum.nemesus.de/viewtopic.php?p=558#p558)
 
 Test UCP: https://ucp.nemesus-world.de
 
